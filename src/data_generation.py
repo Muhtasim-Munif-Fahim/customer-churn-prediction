@@ -23,7 +23,7 @@ def generate_churn_data(
     streaming_tv = rng.binomial(1, 0.45, n).astype(bool)
     num_services = rng.integers(1, 5, n)
     complaints = rng.poisson(0.4, n)
-    avg_call_minutes = rng.lognormal(mean=4.5, sigma=0.5, n)
+    avg_call_minutes = rng.lognormal(mean=4.5, sigma=0.5, size=n)
     late_payments = rng.poisson(0.3, n)
 
     # Churn probability driven by tenure, contract, charges, complaints
